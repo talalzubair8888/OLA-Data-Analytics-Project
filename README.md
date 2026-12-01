@@ -86,6 +86,6 @@ Based on these insights, the following recommendations are put forth:
 ### Assumptions
 
 * Data completeness and accuracy from the cleaned OLA bookings dataset (`data/processed/`) are assumed post-preprocessing.
-* All Key Performance Indicators (KPIs) and DAX measures reflect the **July 1, 2024 – July 30, 2024** reporting window without external imputation.
+* All Key Performance Indicators (KPIs) reflect the **July 1, 2024 – July 30, 2024** reporting window without external imputation.
 * Realized revenue (`Total Bookings Value` / `Success Booking Value`) includes only completed trips (`Booking_Status = 'Success'`), excluding canceled or unfulfilled bookings.
 * External operational variables such as weather conditions, live traffic congestion, and dynamic surge pricing multipliers were not present in the source dataset.
