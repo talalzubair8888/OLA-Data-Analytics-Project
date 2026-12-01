@@ -9,7 +9,7 @@ Insights and recommendations are provided on the following key areas:
 * Category 4: Cancellation Root-Cause Analysis
 * Category 5: Driver & Customer Rating Benchmarks
 
-The dataset was queried in MySQL (`queries/final/ola.sql`) and aggregated using Power Query and DAX formulas before being visualized in Power BI, creating a clean, interactive 5-tab user interface (`Overall`, `Vehicle Type`, `Revenue`, `Cancellation`, and `Ratings`).
+The dataset was queried in MySQL (`queries/final/ola.sql`) before being visualized in Power BI, creating a clean, interactive 5-tab user interface (`Overall`, `Vehicle Type`, `Revenue`, `Cancellation`, and `Ratings`).
 
 ## Dataset Description
 The data model centers on the cleaned OLA ride bookings dataset (`data/processed/`), capturing granular trip records, fare values, payment methods, cancellation reasons, and satisfaction ratings across seven vehicle categories (`Prime Sedan`, `Prime SUV`, `Prime Plus`, `Mini`, `Auto`, `Bike`, and `E-Bike`).
